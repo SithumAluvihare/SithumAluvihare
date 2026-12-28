@@ -31,6 +31,14 @@ I'm a third-year **Electrical and Information Engineering** undergraduate at the
 
 ## 🚀 Projects
 
+### ⭐ Featured: [8-bit Systolic-Array AI Accelerator](https://github.com/SithumAluvihare/Systolic-array-accelerator) 🚧
+
+A 4×4 int8 matrix-multiply engine in Verilog, the same idea behind Google's TPU. The goal: run a quantized MNIST network in simulation, bit-exact against Python.
+
+- **Done:** 48-bit, 3-stage pipelined adder with a self-checking testbench
+- **Next:** MAC unit → processing element → 4×4 array → MNIST
+- **Tech:** Verilog, Vivado, Python
+
 ### 🔩 Hardware and embedded
 
 | Project | What it is | Tech |
